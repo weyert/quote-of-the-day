@@ -1,0 +1,70 @@
+import { createFileRoute } from '@tanstack/react-router'
+import { UsageTracker } from '../components/UsageTracker'
+import { getDaily } from '../daily.functions'
+
+export const Route = createFileRoute('/')({
+  loader: () => getDaily(),
+  component: Page,
+})
+
+function Page() {
+  const { quote, dailyFact, birth } = Route.useLoaderData()
+
+  const [name, ...other] = birth?.description.split(',') ?? []
+
+  return (
+    <main className="h-screen bg-page dark:bg-page text-body dark:text-body wrapper align">
+      <div className="flex flex-col space-y-6 h-full items-center justify-center">
+        <blockquote className="text-2xl w-1/2 flex flex-col space-y-5">
+          <header className="flex flex-row uppercase text-byline space-x-2">
+            <h1>QUOTE OF THE DAY</h1>
+          </header>
+          <section>
+            <p className="text-body leading-relaxed quote relative font-serif">{quote.content}</p>
+            {quote.author && (
+              <p>
+                <cite className="text-byline not-italic">{quote.author}</cite>
+              </p>
+            )}
+          </section>
+        </blockquote>
+        {dailyFact && (
+          <>
+            <div className="border-accent border-2 h-0 w-1/2">&nbsp;</div>
+            <blockquote className="text-2xl w-1/2 flex flex-col space-y-2">
+              <header className="flex flex-row uppercase text-byline space-x-2">
+                <h1>TODAY IN</h1>
+                <h2>{dailyFact.year}</h2>
+              </header>
+              <section>
+                <p className="text-body leading-relaxed quote relative font-serif">{dailyFact.description}</p>
+              </section>
+            </blockquote>
+          </>
+        )}
+        {birth && (
+          <>
+            <div className="border-accent border-2 h-0 w-1/2">&nbsp;</div>
+            <blockquote className="text-2xl w-1/2 flex flex-col space-y-2">
+              <header className="flex flex-row uppercase text-byline space-x-2">
+                <h1>BIRTH TODAY IN</h1>
+                <h2>{birth.year}</h2>
+              </header>
+              <section>
+                <p className="text-body leading-relaxed quote relative font-serif">{name}</p>
+                <p className="text-body leading-relaxed relative font-serif">{other}</p>
+              </section>
+            </blockquote>
+          </>
+        )}
+
+        <UsageTracker usageFacts={{
+          quoteYear: quote.date,
+          factYear: dailyFact?.year,
+          birthYear: birth?.year,
+        }} />
+
+      </div>
+    </main>
+  )
+}

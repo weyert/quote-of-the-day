@@ -1,11 +1,10 @@
-"use client"
 import posthog from "posthog-js";
 
 export interface UsageTrackerProps {
   usageFacts: {
-    quoteYear: number;
-    factYear: number;
-    birthYear: number;
+    quoteYear: string;
+    factYear?: string;
+    birthYear?: string;
   }
 }
 
