@@ -14,12 +14,12 @@ export function randomQuote(author?: string | null) {
 
   const quote = quotes[Math.floor(Math.random() * quotes.length)]
 
-  const quoteDate = quote.date.substr(1)
+  // A leading minus marks a BC date
+  const isBC = quote.date.startsWith('-')
+  const quoteDate = quote.date.substr(isBC ? 1 : 0)
   const isCompleteDate = quote.date.includes('/')
-  // Every date in facts.json is BC, marked by its leading minus
-  const formattedDate = isCompleteDate
-    ? format(parse(quoteDate, 'yyyy/MM/dd', new Date()), "d MMMM y 'BC'")
-    : `${quoteDate} BC`
+  const formattedDate =
+    (isCompleteDate ? format(parse(quoteDate, 'yyyy/MM/dd', new Date()), 'd MMMM y') : quoteDate) + (isBC ? ' BC' : '')
   return {
     date: formattedDate,
     content: quote.description,

@@ -4962,5 +4962,165 @@
     "category1": "By place",
     "category2": "Greece",
     "granularity": "year"
+  },
+  {
+    "date": "-57",
+    "description": "Bak Hyeokgeose founds the kingdom of Silla near present-day Gyeongju. According to legend, he hatched from an egg left by a white horse.",
+    "lang": "en",
+    "category1": "By place",
+    "category2": "Korea",
+    "granularity": "year"
+  },
+  {
+    "date": "414",
+    "description": "King Jangsu of Goguryeo erects a stone stele more than six metres tall in memory of his father, Gwanggaeto the Great.",
+    "lang": "en",
+    "category1": "By place",
+    "category2": "Korea",
+    "granularity": "year"
+  },
+  {
+    "date": "632",
+    "description": "Seondeok becomes the first reigning queen of Silla. Cheomseongdae, the oldest surviving astronomical observatory in Asia, is built during her reign.",
+    "lang": "en",
+    "category1": "By place",
+    "category2": "Korea",
+    "granularity": "year"
+  },
+  {
+    "date": "751",
+    "description": "Chief minister Kim Daeseong starts building the temple of Bulguksa in Silla to honour his parents. It is finished in 774, after his death.",
+    "lang": "en",
+    "category1": "By place",
+    "category2": "Korea",
+    "granularity": "year"
+  },
+  {
+    "date": "918",
+    "description": "General Wang Geon founds Goryeo, the kingdom that gives Korea its name.",
+    "lang": "en",
+    "category1": "By place",
+    "category2": "Korea",
+    "granularity": "year"
+  },
+  {
+    "date": "1377",
+    "description": "The Jikji, the oldest surviving book made with movable metal type, is printed at Heungdeok Temple in Cheongju. The Gutenberg Bible follows 78 years later.",
+    "lang": "en",
+    "category1": "By place",
+    "category2": "Korea",
+    "granularity": "year"
+  },
+  {
+    "date": "1392",
+    "description": "General Yi Seong-gye overthrows Goryeo and founds the Joseon dynasty, which lasts for 505 years.",
+    "lang": "en",
+    "category1": "By place",
+    "category2": "Korea",
+    "granularity": "year"
+  },
+  {
+    "date": "1441",
+    "description": "The cheugugi, the first standardised rain gauge, is invented during the reign of Sejong the Great.",
+    "lang": "en",
+    "category1": "By place",
+    "category2": "Korea",
+    "granularity": "year"
+  },
+  {
+    "date": "1446",
+    "description": "King Sejong the Great publishes Hangul, a new alphabet for the Korean language. The elite look down on it for centuries, but it is now the script of all Koreans.",
+    "lang": "en",
+    "category1": "By place",
+    "category2": "Korea",
+    "granularity": "year"
+  },
+  {
+    "date": "1592/08/15",
+    "description": "Admiral Yi Sun-sin defeats the Japanese fleet at Hansan Island and halts its advance along the southern coast.",
+    "lang": "en",
+    "category1": "By place",
+    "category2": "Korea",
+    "granularity": "year"
+  },
+  {
+    "date": "1597",
+    "description": "“Your Majesty, I still have twelve warships.” Admiral Yi Sun-sin refuses to give up the navy, then holds off a Japanese fleet at least ten times larger at Myeongnyang.",
+    "lang": "en",
+    "category1": "By place",
+    "category2": "Korea",
+    "granularity": "year"
+  },
+  {
+    "date": "1796",
+    "description": "King Jeongjo completes Hwaseong Fortress in Suwon, built to honour his father, Crown Prince Sado, who was locked in a rice chest until he died.",
+    "lang": "en",
+    "category1": "By place",
+    "category2": "Korea",
+    "granularity": "year"
+  },
+  {
+    "date": "1919/03/01",
+    "description": "A declaration of independence is read out in a Seoul restaurant. It starts the March First Movement, with protests against Japanese rule all over Korea.",
+    "lang": "en",
+    "category1": "By place",
+    "category2": "Korea",
+    "granularity": "year"
+  },
+  {
+    "date": "1948/08/15",
+    "description": "The Republic of Korea is founded, with Syngman Rhee as its first president.",
+    "lang": "en",
+    "category1": "By place",
+    "category2": "South Korea",
+    "granularity": "year"
+  },
+  {
+    "date": "1953/07/27",
+    "description": "An armistice ends the fighting in the Korean War and creates the Demilitarised Zone. A peace treaty has never been signed.",
+    "lang": "en",
+    "category1": "By place",
+    "category2": "South Korea",
+    "granularity": "year"
+  },
+  {
+    "date": "1987/06/10",
+    "description": "Mass protests for democracy break out across South Korea. Within three weeks, the military regime agrees to direct presidential elections.",
+    "lang": "en",
+    "category1": "By place",
+    "category2": "South Korea",
+    "granularity": "year"
+  },
+  {
+    "date": "1988/09/17",
+    "description": "The Summer Olympics open in Seoul. South Korea goes on to win 12 gold medals and finishes fourth.",
+    "lang": "en",
+    "category1": "By place",
+    "category2": "South Korea",
+    "granularity": "year"
+  },
+  {
+    "date": "1998",
+    "description": "About 3.5 million South Koreans hand in their gold, including wedding rings, to help their country through the Asian financial crisis. Together they collect about 227 tonnes.",
+    "lang": "en",
+    "category1": "By place",
+    "category2": "South Korea",
+    "granularity": "year"
+  },
+  {
+    "date": "2002",
+    "description": "Co-hosts South Korea beat Portugal, Italy and Spain to become the first Asian team in the semi-finals of a men's football World Cup.",
+    "lang": "en",
+    "category1": "By place",
+    "category2": "South Korea",
+    "granularity": "year"
+  },
+  {
+    "date": "2024",
+    "description": "Han Kang becomes the first Korean and the first Asian woman to win the Nobel Prize in Literature.",
+    "lang": "en",
+    "category1": "By place",
+    "category2": "South Korea",
+    "granularity": "year"
   }
 ]
