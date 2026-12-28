@@ -10,6 +10,11 @@ export const Route = createRootRoute({
     meta: [
       { charSet: 'utf-8' },
       { name: 'viewport', content: 'width=device-width, initial-scale=1.0' },
+      { title: 'Quote of the Day' },
+      {
+        name: 'description',
+        content: 'A random moment from history, plus an event and a birth from this day in the past.',
+      },
     ],
     links: [{ rel: 'icon', href: '/favicon.ico' }],
   }),
