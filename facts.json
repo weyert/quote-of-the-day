@@ -5121,5 +5121,213 @@
     "category1": "By place",
     "category2": "South Korea",
     "granularity": "year"
+  },
+  {
+    "date": "612",
+    "description": "General Eulji Mundeok of Goguryeo destroys a Sui army at the Salsu River. According to the chronicles, only 2,700 of 305,000 soldiers return.",
+    "lang": "en",
+    "category1": "By place",
+    "category2": "Korea",
+    "granularity": "year"
+  },
+  {
+    "date": "676",
+    "description": "Silla drives its former ally Tang China out and unites most of the Korean peninsula.",
+    "lang": "en",
+    "category1": "By place",
+    "category2": "Korea",
+    "granularity": "year"
+  },
+  {
+    "date": "698",
+    "description": "Dae Joyeong founds Balhae in the north, on former lands of Goguryeo.",
+    "lang": "en",
+    "category1": "By place",
+    "category2": "Korea",
+    "granularity": "year"
+  },
+  {
+    "date": "771",
+    "description": "The Bell of King Seongdeok is finished after 34 years of trying. At almost 19 tonnes, it is still the largest old bell in Korea.",
+    "lang": "en",
+    "category1": "By place",
+    "category2": "Korea",
+    "granularity": "year"
+  },
+  {
+    "date": "1019",
+    "description": "General Gang Gam-chan of Goryeo crushes a Khitan army at Gwiju. The Khitan never invade again.",
+    "lang": "en",
+    "category1": "By place",
+    "category2": "Korea",
+    "granularity": "year"
+  },
+  {
+    "date": "1145",
+    "description": "Kim Busik completes the Samguk Sagi, the oldest surviving chronicle of Korean history.",
+    "lang": "en",
+    "category1": "By place",
+    "category2": "Korea",
+    "granularity": "year"
+  },
+  {
+    "date": "1251",
+    "description": "During the Mongol invasions, monks finish carving the Buddhist scriptures into more than 81,000 wooden printing blocks. They are now kept at the temple of Haeinsa.",
+    "lang": "en",
+    "category1": "By place",
+    "category2": "Korea",
+    "granularity": "year"
+  },
+  {
+    "date": "1402",
+    "description": "Korean scholars complete the Kangnido, a world map that already shows Africa and Europe.",
+    "lang": "en",
+    "category1": "By place",
+    "category2": "Korea",
+    "granularity": "year"
+  },
+  {
+    "date": "1592/05/23",
+    "description": "A Japanese invasion fleet reaches Busan. It is the start of the Imjin War, which lasts until 1598.",
+    "lang": "en",
+    "category1": "By place",
+    "category2": "Korea",
+    "granularity": "year"
+  },
+  {
+    "date": "1610",
+    "description": "Royal physician Heo Jun completes the Donguibogam, a medical encyclopedia that is now on UNESCO's Memory of the World Register.",
+    "lang": "en",
+    "category1": "By place",
+    "category2": "Korea",
+    "granularity": "year"
+  },
+  {
+    "date": "1637",
+    "description": "After a siege of 47 days in Namhansanseong, King Injo surrenders to the Qing emperor and has to bow before him.",
+    "lang": "en",
+    "category1": "By place",
+    "category2": "Korea",
+    "granularity": "year"
+  },
+  {
+    "date": "1653",
+    "description": "The Dutch ship Sperwer is wrecked on Jeju. Bookkeeper Hendrick Hamel is kept in Korea for 13 years, escapes to Japan and writes about his stay.",
+    "lang": "en",
+    "category1": "By place",
+    "category2": "Korea",
+    "granularity": "year"
+  },
+  {
+    "date": "1795",
+    "description": "Merchant Kim Man-deok spends most of her fortune on food for the starving people of Jeju. When the king offers a reward, she asks to see Mount Geumgang.",
+    "lang": "en",
+    "category1": "By place",
+    "category2": "Korea",
+    "granularity": "year"
+  },
+  {
+    "date": "1861",
+    "description": "Kim Jeong-ho publishes the Daedongyeojido, a map of Korea in 22 folding booklets. Put together, it is almost seven metres tall.",
+    "lang": "en",
+    "category1": "By place",
+    "category2": "Korea",
+    "granularity": "year"
+  },
+  {
+    "date": "1886/05/31",
+    "description": "Mary Scranton opens Ewha, the first modern school for girls in Korea, with a single student.",
+    "lang": "en",
+    "category1": "By place",
+    "category2": "Korea",
+    "granularity": "year"
+  },
+  {
+    "date": "1887",
+    "description": "The first electric lights in Korea are switched on at Gyeongbokgung Palace.",
+    "lang": "en",
+    "category1": "By place",
+    "category2": "Korea",
+    "granularity": "year"
+  },
+  {
+    "date": "1894",
+    "description": "After a large peasant uprising, the Gabo Reforms abolish slavery and hereditary status.",
+    "lang": "en",
+    "category1": "By place",
+    "category2": "Korea",
+    "granularity": "year"
+  },
+  {
+    "date": "1895/10/08",
+    "description": "Queen Min, later known as Empress Myeongseong, is murdered in her palace by assassins sent by the Japanese minister.",
+    "lang": "en",
+    "category1": "By place",
+    "category2": "Korea",
+    "granularity": "year"
+  },
+  {
+    "date": "1896/04/07",
+    "description": "Seo Jae-pil launches The Independent, the first newspaper written entirely in Hangul, with an English page for foreigners.",
+    "lang": "en",
+    "category1": "By place",
+    "category2": "Korea",
+    "granularity": "year"
+  },
+  {
+    "date": "1897/10/12",
+    "description": "King Gojong crowns himself emperor and proclaims the Korean Empire, to show that Korea is independent.",
+    "lang": "en",
+    "category1": "By place",
+    "category2": "Korea",
+    "granularity": "year"
+  },
+  {
+    "date": "1907",
+    "description": "Three Korean envoys travel to the peace conference in The Hague to protest against Japan, but are not let in. One of them, Yi Jun, dies there.",
+    "lang": "en",
+    "category1": "By place",
+    "category2": "Korea",
+    "granularity": "year"
+  },
+  {
+    "date": "1909/10/26",
+    "description": "An Jung-geun shoots Ito Hirobumi, the former Japanese resident-general of Korea, at Harbin station.",
+    "lang": "en",
+    "category1": "By place",
+    "category2": "Korea",
+    "granularity": "year"
+  },
+  {
+    "date": "1910/08/29",
+    "description": "Japan annexes Korea. The occupation lasts until 1945.",
+    "lang": "en",
+    "category1": "By place",
+    "category2": "Korea",
+    "granularity": "year"
+  },
+  {
+    "date": "1919/04/11",
+    "description": "Korean exiles in Shanghai form a provisional government and choose the name Republic of Korea.",
+    "lang": "en",
+    "category1": "By place",
+    "category2": "Korea",
+    "granularity": "year"
+  },
+  {
+    "date": "1926/10/01",
+    "description": "The silent film Arirang by Na Woon-gyu opens in Seoul and becomes a sensation. No copy is known to survive.",
+    "lang": "en",
+    "category1": "By place",
+    "category2": "Korea",
+    "granularity": "year"
+  },
+  {
+    "date": "1936/08/09",
+    "description": "Sohn Kee-chung wins the Olympic marathon in Berlin, but has to run for Japan under a Japanese name. A Korean newspaper removes the Japanese flag from his photo.",
+    "lang": "en",
+    "category1": "By place",
+    "category2": "Korea",
+    "granularity": "year"
   }
 ]
