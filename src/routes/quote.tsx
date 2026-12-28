@@ -28,23 +28,27 @@ function Page() {
             )}
           </section>
         </blockquote>
-        <div className="border-accent border-2 h-0 w-1/2">&nbsp;</div>
-        <blockquote className="text-2xl w-1/2 flex flex-col space-y-2">
-          <header className="flex flex-row uppercase text-byline space-x-2">
-            <h1>TODAY IN</h1>
-            <h2>{dailyFact.year}</h2>
-          </header>
-          <section>
-            <p className="text-body leading-relaxed quote relative font-serif">
-              {dailyFact.description}
-            </p>
-          </section>
-        </blockquote>
+        {dailyFact && (
+          <>
+            <div className="border-accent border-2 h-0 w-1/2">&nbsp;</div>
+            <blockquote className="text-2xl w-1/2 flex flex-col space-y-2">
+              <header className="flex flex-row uppercase text-byline space-x-2">
+                <h1>TODAY IN</h1>
+                <h2>{dailyFact.year}</h2>
+              </header>
+              <section>
+                <p className="text-body leading-relaxed quote relative font-serif">
+                  {dailyFact.description}
+                </p>
+              </section>
+            </blockquote>
+          </>
+        )}
 
         <UsageTracker usageFacts={{
           quoteYear: quote.date,
-          factYear: dailyFact.year,
-          birthYear: birth.year,
+          factYear: dailyFact?.year,
+          birthYear: birth?.year,
         }} />
 
       </div>

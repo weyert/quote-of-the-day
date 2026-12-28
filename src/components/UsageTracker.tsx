@@ -3,8 +3,8 @@ import posthog from "posthog-js";
 export interface UsageTrackerProps {
   usageFacts: {
     quoteYear: string;
-    factYear: string;
-    birthYear: string;
+    factYear?: string;
+    birthYear?: string;
   }
 }
 

@@ -5,7 +5,9 @@ type Entry = { year: string; description: string }
 
 const getEntries = defineCachedFunction(
   async (kind: Kind, month: number, date: number) => {
-    const response = await fetch(`https://byabbe.se/on-this-day/${month}/${date}/${kind}.json`)
+    const response = await fetch(`https://byabbe.se/on-this-day/${month}/${date}/${kind}.json`, {
+      signal: AbortSignal.timeout(5000),
+    })
     // Throwing keeps failed responses out of the cache
     if (!response.ok) throw new Error(`byabbe.se responded with ${response.status}`)
     const body: Record<Kind, Entry[]> = await response.json()
