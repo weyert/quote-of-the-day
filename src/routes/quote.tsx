@@ -1,34 +1,14 @@
-import * as React from "react";
-import { UsageTracker } from "../../components/UsageTracker";
+import { createFileRoute } from "@tanstack/react-router";
+import { UsageTracker } from "../components/UsageTracker";
+import { getDaily } from "../daily.functions";
 
-async function getQuoteOfDay() {
-  const apiHost = process.env.API_HOST;
-  const requestUrl = `${apiHost}/api/randomQuote`;
-  console.log(`Fetching data from: ${requestUrl}...`)
-  const res = await fetch(requestUrl, { cache: "no-store" });
-  return res.json();
-}
+export const Route = createFileRoute("/quote")({
+  loader: () => getDaily(),
+  component: Page,
+});
 
-async function getFactOfDay() {
-  const apiHost = process.env.API_HOST;
-  const requestUrl = `${apiHost}/api/randomFact`;
-  console.log(`Fetching data from: ${requestUrl}...`)
-  const res = await fetch(requestUrl, { cache: "no-store" });
-  return res.json();
-}
-
-async function getBirthOfDay() {
-  const apiHost = process.env.API_HOST;
-  const requestUrl = `${apiHost}/api/randomBirth`;
-  console.log(`Fetching data from: ${requestUrl}...`)
-  const res = await fetch(requestUrl, { cache: "no-store" });
-  return res.json();
-}
-
-export default async function Page() {
-  const quote = await getQuoteOfDay();
-  const dailyFact = await getFactOfDay();
-  const birth = await getBirthOfDay();
+function Page() {
+  const { quote, dailyFact, birth } = Route.useLoaderData();
 
   return (
     <main className="h-screen bg-page dark:bg-page text-body dark:text-body wrapper align">
@@ -62,7 +42,7 @@ export default async function Page() {
         </blockquote>
 
         <UsageTracker usageFacts={{
-          quoteYear: quote.year ?? quote.date,
+          quoteYear: quote.date,
           factYear: dailyFact.year,
           birthYear: birth.year,
         }} />

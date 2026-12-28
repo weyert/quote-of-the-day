@@ -1,0 +1,32 @@
+import type { ReactNode } from 'react'
+import { createRootRoute, HeadContent, Scripts } from '@tanstack/react-router'
+import '@fontsource/source-sans-3/latin-400.css'
+import '@fontsource/source-serif-4/latin-700.css'
+import '../styles/globals.css'
+import { CSPostHogProvider } from '../components/PostHogProvider'
+
+export const Route = createRootRoute({
+  head: () => ({
+    meta: [
+      { charSet: 'utf-8' },
+      { name: 'viewport', content: 'width=device-width, initial-scale=1.0' },
+    ],
+    links: [{ rel: 'icon', href: '/favicon.ico' }],
+  }),
+  notFoundComponent: () => "Couldn't find requested resource",
+  shellComponent: RootDocument,
+})
+
+function RootDocument({ children }: { children: ReactNode }) {
+  return (
+    <html lang="en">
+      <head>
+        <HeadContent />
+      </head>
+      <body className="selection:bg-accent selection:text-white">
+        <CSPostHogProvider>{children}</CSPostHogProvider>
+        <Scripts />
+      </body>
+    </html>
+  )
+}

@@ -1,8 +1,7 @@
 import allQuotes from '../../facts.json'
 import { parse, format } from 'date-fns'
 
-export default (req, res) => {
-  const { author } = req.query
+export function randomQuote(author?: string | null) {
   let quotes = allQuotes
 
   if (author) {
@@ -21,12 +20,11 @@ export default (req, res) => {
   const formattedDate = isCompleteDate
     ? format(parse(quoteDate, 'yyyy/MM/dd', new Date()), 'MMMMMM')
     : `${quoteDate} ${kind}`
-  const formattedQuote = {
+  return {
     date: formattedDate,
     content: quote.description,
     category: quote.category1,
     country: quote.category2,
     author: `${formattedDate}, ${quote.category2}, ${quote.category1}`,
   }
-  res.status(200).json(formattedQuote)
 }
