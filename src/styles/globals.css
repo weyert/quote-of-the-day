@@ -3,12 +3,13 @@
 @tailwind utilities;
 
 :root {
+  color-scheme: light dark;
   --font-serif: 'Source Serif 4';
   --font-sans-serif: 'Source Sans 3';
   --main-bg-color: 251, 248, 231;
   --quote-text-color: 0, 0, 0;
   --quote-marker-color: 255, 0, 0;
-  --author-text-color: 164, 148, 106;
+  --author-text-color: 122, 106, 66;
 }
 
 @media (prefers-color-scheme: dark) {
@@ -22,13 +23,17 @@
 
 .quote::before {
   content: '“';
-  position: absolute;
-  left: -4rem;
-  top: 0;
-
-  font-size: 4em;
-  font-weight: 800;
+  display: block;
+  height: 0.45em;
+  font-size: 6rem;
   line-height: 1;
-
   color: rgb(var(--quote-marker-color));
+}
+
+@media (min-width: 1024px) {
+  .quote::before {
+    position: absolute;
+    right: calc(100% + 1.5rem);
+    top: -0.08em;
+  }
 }
