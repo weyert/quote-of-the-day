@@ -16,10 +16,10 @@ export function randomQuote(author?: string | null) {
 
   const quoteDate = quote.date.substr(1)
   const isCompleteDate = quote.date.includes('/')
-  const kind = quote.date === '-' ? 'BC' : 'AD'
+  // Every date in facts.json is BC, marked by its leading minus
   const formattedDate = isCompleteDate
-    ? format(parse(quoteDate, 'yyyy/MM/dd', new Date()), 'MMMMMM')
-    : `${quoteDate} ${kind}`
+    ? format(parse(quoteDate, 'yyyy/MM/dd', new Date()), "d MMMM y 'BC'")
+    : `${quoteDate} BC`
   return {
     date: formattedDate,
     content: quote.description,
