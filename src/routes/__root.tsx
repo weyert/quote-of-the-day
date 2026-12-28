@@ -16,7 +16,11 @@ export const Route = createRootRoute({
         content: 'A random moment from history, plus an event and a birth from this day in the past.',
       },
     ],
-    links: [{ rel: 'icon', href: '/favicon.ico' }],
+    links: [
+      { rel: 'icon', href: '/favicon.ico', sizes: '32x32' },
+      { rel: 'icon', href: '/favicon.svg', type: 'image/svg+xml' },
+      { rel: 'apple-touch-icon', href: '/apple-touch-icon.png' },
+    ],
   }),
   notFoundComponent: () => "Couldn't find requested resource",
   shellComponent: RootDocument,
@@ -28,7 +32,7 @@ function RootDocument({ children }: { children: ReactNode }) {
       <head>
         <HeadContent />
       </head>
-      <body className="selection:bg-accent selection:text-white">
+      <body className="bg-page text-body selection:bg-accent selection:text-page">
         <CSPostHogProvider>{children}</CSPostHogProvider>
         <Scripts />
       </body>
