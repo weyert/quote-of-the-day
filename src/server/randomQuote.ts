@@ -6,6 +6,9 @@ export function randomQuote(author?: string | null) {
 
   if (author) {
     quotes = quotes.filter((quote) => quote.author?.toLowerCase().includes(author.toLowerCase()))
+  } else if (Math.random() < 0.2) {
+    // Few entries cover Korean history, so give it extra visits
+    quotes = quotes.filter((quote) => quote.category2?.includes('Korea'))
   }
 
   if (!quotes.length) {
